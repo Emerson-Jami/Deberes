@@ -1,0 +1,2 @@
+Cedula: 1755851860 | Nombre: emerson jami | Apellido: jami | Sueldo: $189
+Cedula: 1755851803 | Nombre: Joel Santiago | Apellido: Jami Gonzaga | Sueldo: $198.79
